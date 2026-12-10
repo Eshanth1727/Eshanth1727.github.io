@@ -9,7 +9,7 @@ export const PROFILE = {
   github: 'https://github.com/Eshanth1727',
   linkedin: 'https://www.linkedin.com/in/eshanth-donikena-28ba1a349/',
   resumeUrl: '/assets/Eshanth_Donikena_Resume.pdf',
-  portraitUrl: '/assets/eshanth-portrait.jpeg',
+  portraitUrl: '/assets/eshanth-portrait.jpg',
 }
 
 export const NAV_LINKS = [

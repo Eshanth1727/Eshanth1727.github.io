@@ -59,7 +59,7 @@ function LiquidCore({ pointer }) {
 
         <mesh scale={0.72}>
           <sphereGeometry args={[1, 24, 24]} />
-          <meshBasicMaterial color="#7be0d6" transparent opacity={0.16} />
+          <meshBasicMaterial color="#d2bd98" transparent opacity={0.14} />
         </mesh>
       </group>
     </Float>
@@ -272,10 +272,10 @@ function StudioEnvironment() {
   return (
     <Environment resolution={256}>
       <group rotation={[-Math.PI / 3, 0, 0]}>
-        <Lightformer form="circle" intensity={3.5} color="#c2cdff" scale={6} position={[0, 4, -4]} />
-        <Lightformer form="rect" intensity={2.4} color="#7fe3d8" scale={[8, 2, 1]} position={[-5, 1, 2]} />
-        <Lightformer form="rect" intensity={2.2} color="#6d7be0" scale={[8, 3, 1]} position={[5, -2, 3]} />
-        <Lightformer form="ring" intensity={1.6} color="#eef1ff" scale={4} position={[0, -4, 4]} />
+        <Lightformer form="circle" intensity={3.2} color="#dce2f5" scale={6} position={[0, 4, -4]} />
+        <Lightformer form="rect" intensity={2.1} color="#d6c09d" scale={[8, 2, 1]} position={[-5, 1, 2]} />
+        <Lightformer form="rect" intensity={2.0} color="#7e8cc7" scale={[8, 3, 1]} position={[5, -2, 3]} />
+        <Lightformer form="ring" intensity={1.4} color="#f3f1ec" scale={4} position={[0, -4, 4]} />
       </group>
     </Environment>
   )

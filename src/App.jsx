@@ -4,8 +4,6 @@ import {
   ArrowDown,
   ArrowUpRight,
   Award,
-  BarChart3,
-  BrainCircuit,
   Check,
   Copy,
   Download,
@@ -19,6 +17,7 @@ import {
 } from 'lucide-react'
 import AmbientSpace from './components/AmbientSpace.jsx'
 import OrbScene from './components/OrbScene.jsx'
+import Portrait3D from './components/Portrait3D.jsx'
 import ProjectArt from './components/ProjectArt.jsx'
 import ProjectModal from './components/ProjectModal.jsx'
 import TiltCard from './components/TiltCard.jsx'
@@ -243,18 +242,6 @@ export default function App() {
               <span>FIG. 01 · DRAG TO ORBIT</span>
               <span>Ideas in motion</span>
             </div>
-            <div className="floating-label label-top">
-              <span className="label-icon">
-                <BrainCircuit size={15} />
-              </span>
-              APPLIED AI
-            </div>
-            <div className="floating-label label-bottom">
-              <span className="label-icon">
-                <BarChart3 size={15} />
-              </span>
-              DATA THINKING
-            </div>
           </motion.div>
 
           <a className="scroll-cue" href="#about">
@@ -276,20 +263,7 @@ export default function App() {
                   </>
                 }
               />
-              <TiltCard className="portrait-card" maxTilt={6}>
-                <div className="portrait-frame">
-                  <img
-                    className="portrait-img"
-                    src={PROFILE.portraitUrl}
-                    alt="Eshanth Donikena"
-                    loading="lazy"
-                  />
-                </div>
-                <div className="portrait-caption">
-                  <span>{PROFILE.name.toUpperCase()}</span>
-                  <span>B.TECH CS &amp; AI</span>
-                </div>
-              </TiltCard>
+              <Portrait3D imageUrl={PROFILE.portraitUrl} />
               <div className="focus-strip" aria-label="Focus areas">
                 {FOCUS_AREAS.map((area) => (
                   <span key={area}>{area}</span>

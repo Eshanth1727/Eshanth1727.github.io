@@ -12,10 +12,10 @@ function StarField({ scrollRef, pointerRef, reducedMotion }) {
     const pos = new Float32Array(count * 3)
     const col = new Float32Array(count * 3)
     const palette = [
-      new THREE.Color('#aebaff'),
-      new THREE.Color('#7f92ff'),
-      new THREE.Color('#6ee7d8'),
-      new THREE.Color('#c8d1ff'),
+      new THREE.Color('#d8d2c7'),
+      new THREE.Color('#9ea6bf'),
+      new THREE.Color('#cbb695'),
+      new THREE.Color('#b6bccb'),
     ]
 
     for (let i = 0; i < count; i++) {
@@ -68,10 +68,10 @@ function StarField({ scrollRef, pointerRef, reducedMotion }) {
           />
         </bufferGeometry>
         <pointsMaterial
-          size={0.055}
+          size={0.042}
           vertexColors
           transparent
-          opacity={0.55}
+          opacity={0.34}
           sizeAttenuation
           depthWrite={false}
           blending={THREE.AdditiveBlending}
